@@ -1,14 +1,37 @@
 {
   "name": "wingoaaal-mcp",
   "version": "1.0.0",
-  "description": "MCP server for wingoaaal football tools — stdio proxy to the hosted remote server at https://wingoaaal.xyz/api/mcp",
+  "description": "Stdio MCP server for wingoaaal football tools — proxies to https://wingoaaal.xyz/api/mcp",
   "type": "module",
-  "bin": { "wingoaaal-mcp": "./index.js" },
+  "bin": {
+    "wingoaaal-mcp": "./index.js"
+  },
   "main": "./index.js",
-  "files": ["index.js", "README.md"],
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2"
   },
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rectinajh/wingoaaal-mcp.git"
+  },
+  "homepage": "https://wingoaaal.xyz/developers",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "football",
+    "soccer",
+    "sports",
+    "quiz",
+    "standings"
+  ],
+  "author": "wingoaaal"
 }
