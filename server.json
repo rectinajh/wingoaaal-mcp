@@ -1,18 +1,18 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "xyz.wingoaaal/football",
-  "description": "Free football tools for AI agents: daily quiz, formation simulator (1,000 matches), league tables, fixtures, results and analysis articles. Read-only, no API key.",
+  "title": "wingoaaal Football",
+  "description": "Free football tools for AI agents: quiz, formation simulator, league tables, fixtures, results.",
   "version": "1.0.0",
-  "websiteUrl": "https://wingoaaal.xyz",
   "repository": {
     "url": "https://github.com/rectinajh/wingoaaal-mcp",
     "source": "github"
   },
+  "websiteUrl": "https://wingoaaal.xyz/developers",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://wingoaaal.xyz/api/mcp"
     }
-  ],
-  "homepage": "https://wingoaaal.xyz/developers"
+  ]
 }
