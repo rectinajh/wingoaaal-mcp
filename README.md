@@ -27,6 +27,34 @@ Docs:      https://wingoaaal.xyz/developers
 Design: read-only (no submissions, no betting data), every result includes a `Source:` link,
 rate limited to 60 requests/minute per IP.
 
+## Two ways to connect
+
+### 1) Remote HTTP (recommended)
+
+Point any MCP client straight at the hosted endpoint:
+
+```
+https://wingoaaal.xyz/api/mcp
+```
+
+### 2) stdio via npx (for clients that only support stdio)
+
+This repo is also a tiny stdio proxy that forwards every tool call to the hosted endpoint:
+
+```bash
+npx -y github:rectinajh/wingoaaal-mcp
+```
+
+Client config:
+
+```json
+{
+  "mcpServers": {
+    "wingoaaal": { "command": "npx", "args": ["-y", "github:rectinajh/wingoaaal-mcp"] }
+  }
+}
+```
+
 ## Add it to a client
 
 **Claude** (web/desktop): Settings → Connectors → Add custom connector → `https://wingoaaal.xyz/api/mcp`

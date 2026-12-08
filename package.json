@@ -1,0 +1,14 @@
+{
+  "name": "wingoaaal-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for wingoaaal football tools — stdio proxy to the hosted remote server at https://wingoaaal.xyz/api/mcp",
+  "type": "module",
+  "bin": { "wingoaaal-mcp": "./index.js" },
+  "main": "./index.js",
+  "files": ["index.js", "README.md"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "engines": { "node": ">=20" }
+}
