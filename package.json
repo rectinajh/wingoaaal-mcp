@@ -36,6 +36,7 @@
   ],
   "author": "wingoaaal",
   "scripts": {
+    "build": "node --check index.js",
     "start": "node index.js"
   }
 }
