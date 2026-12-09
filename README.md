@@ -1,5 +1,7 @@
 # wingoaaal Football MCP (remote)
 
+[![mcptry](https://mcptry.com/badge/xyz.wingoaaal/football)](https://mcptry.com/servers/xyz.wingoaaal/football)
+
 A **remote** [Model Context Protocol](https://modelcontextprotocol.io) server exposing free football tools
 and read-only football data from [wingoaaal.xyz](https://wingoaaal.xyz).
 
