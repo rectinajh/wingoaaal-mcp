@@ -2,6 +2,8 @@
 
 [![mcptry](https://mcptry.com/badge/xyz.wingoaaal/football)](https://mcptry.com/servers/xyz.wingoaaal/football)
 
+[![wingoaaal Football — listed on Serverdex](https://serverdex.io/brand/badge.svg)](https://serverdex.io/server/xyz-wingoaaal-football?utm_source=badge)
+
 A **remote** [Model Context Protocol](https://modelcontextprotocol.io) server exposing free football tools
 and read-only football data from [wingoaaal.xyz](https://wingoaaal.xyz).
 
