@@ -2,8 +2,6 @@
 
 [![mcptry](https://mcptry.com/badge/xyz.wingoaaal/football)](https://mcptry.com/servers/xyz.wingoaaal/football)
 
-[![wingoaaal Football — listed on Serverdex](https://serverdex.io/brand/badge.svg)](https://serverdex.io/server/xyz-wingoaaal-football?utm_source=badge)
-
 A **remote** [Model Context Protocol](https://modelcontextprotocol.io) server exposing free football tools
 and read-only football data from [wingoaaal.xyz](https://wingoaaal.xyz).
 
@@ -14,6 +12,25 @@ Endpoint:  https://wingoaaal.xyz/api/mcp
 Transport: Streamable HTTP
 Health:    https://wingoaaal.xyz/api/mcp/health
 Docs:      https://wingoaaal.xyz/developers
+```
+
+## Why this server
+
+- **Read-only**: no betting, account, or write operations.
+- **Small tool surface**: 7 named football tools, not a generic fetch proxy.
+- **Answer-ready**: every call returns readable text plus `structuredContent` and a `Source:` URL.
+- **No setup**: remote Streamable HTTP endpoint, or one-line `npx` stdio proxy.
+- **Free**: no API key, no sign-up, 60 requests/minute per IP.
+
+## What you can ask
+
+```
+"Show me the Premier League table and the top three."
+"What football is on today? Filter for Arsenal."
+"How did Manchester United get on in their last match?"
+"Which is better, 4-3-3 or 4-4-2? Run 1,000 matches."
+"Give me today's five-question football quiz."
+"Find a football article about offside."
 ```
 
 ## Tools
@@ -30,6 +47,49 @@ Docs:      https://wingoaaal.xyz/developers
 
 Design: read-only (no submissions, no betting data), every result includes a `Source:` link,
 rate limited to 60 requests/minute per IP.
+
+## Example calls
+
+### League table (natural language)
+
+```bash
+curl -X POST https://wingoaaal.xyz/api/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":
+       {"name":"get_league_table",
+        "arguments":{"league":"Premier League"}}}'
+```
+
+`league` accepts names such as `Premier League`, `EPL`, `La Liga`, `Serie A`,
+`Bundesliga`, `Champions League`. You do not need to know internal league codes.
+
+### Fixtures for a date
+
+```bash
+curl -X POST https://wingoaaal.xyz/api/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":
+       {"name":"get_football_fixtures",
+        "arguments":{"date":"2026-12-13","team":"Arsenal","limit":5}}}'
+```
+
+### Today's quiz
+
+```bash
+curl -X POST https://wingoaaal.xyz/api/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":3,"method":"tools/call","params":
+       {"name":"get_daily_quiz","arguments":{}}}'
+```
+
+Each response includes:
+
+- human-readable `content`
+- machine-readable `structuredContent`
+- a `Source:` link with `utm_source=mcp` attribution
 
 ## Two ways to connect
 
@@ -93,6 +153,33 @@ curl -X POST https://wingoaaal.xyz/api/mcp \
   -H 'Accept: application/json, text/event-stream' \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
 ```
+
+## Response format
+
+Tools that return data expose an `outputSchema` and `structuredContent`, so MCP
+clients can parse results without guessing from text. Every tool is annotated
+`readOnlyHint: true`, `destructiveHint: false` and `idempotentHint: true`.
+
+```
+content          → readable answer (safe to show to the user)
+structuredContent → JSON fields for agents/UI
+Source: URL      → canonical page, with UTM attribution
+```
+
+## Limits and privacy
+
+- Read-only endpoints; no betting or account actions.
+- No API key, no OAuth, no cookies.
+- Rate limit: 60 requests/minute per IP.
+- Tool calls are aggregated for reliability (tool name, latency, success/failure);
+  no message content is stored.
+
+## Registry listings
+
+- [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=wingoaaal) — `xyz.wingoaaal/football`
+- [Glama](https://glama.ai/mcp/servers/rectinajh/wingoaaal-mcp)
+- [Serverdex](https://serverdex.io/server/xyz-wingoaaal-football)
+- [mcptry](https://mcptry.com/servers/xyz.wingoaaal/football)
 
 ## Licence
 
