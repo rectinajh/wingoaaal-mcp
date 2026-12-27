@@ -1,6 +1,7 @@
 # wingoaaal Football MCP (remote)
 
 [![mcptry](https://mcptry.com/badge/xyz.wingoaaal/football)](https://mcptry.com/servers/xyz.wingoaaal/football)
+[![wingoaaal Football MCP on mcprush](https://mcprush.com/badge/wingoaaal-football-mcp/score.svg)](https://mcprush.com/to/wingoaaal-football-mcp?ref=badge)
 
 A **remote** [Model Context Protocol](https://modelcontextprotocol.io) server exposing free football tools
 and read-only football data from [wingoaaal.xyz](https://wingoaaal.xyz).
@@ -91,7 +92,7 @@ Each response includes:
 - machine-readable `structuredContent`
 - a `Source:` link with `utm_source=mcp` attribution
 
-## Two ways to connect
+## Three ways to connect
 
 ### 1) Remote HTTP (recommended)
 
@@ -117,6 +118,14 @@ Client config:
     "wingoaaal": { "command": "npx", "args": ["-y", "github:rectinajh/wingoaaal-mcp"] }
   }
 }
+```
+
+### 3) via mcprush (hosted gateway)
+
+[mcprush](https://mcprush.com/wingoaaal/wingoaaal-football-mcp) lists this server and routes calls through its gateway to the publisher's endpoint (tool-list grade 96/100 · 7 tools · MIT). Free to install; the gateway uses your mcprush key, and calls show up in its studio.
+
+```bash
+npx mcprush@latest add wingoaaal/wingoaaal-football-mcp
 ```
 
 ## Add it to a client
@@ -180,6 +189,7 @@ Source: URL      → canonical page, with UTM attribution
 - [Glama](https://glama.ai/mcp/servers/rectinajh/wingoaaal-mcp)
 - [Serverdex](https://serverdex.io/server/xyz-wingoaaal-football)
 - [mcptry](https://mcptry.com/servers/xyz.wingoaaal/football)
+- [mcprush](https://mcprush.com/wingoaaal/wingoaaal-football-mcp) — tool-list grade 96/100 · 7 tools
 
 ## Licence
 
