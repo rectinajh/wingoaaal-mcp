@@ -2,6 +2,7 @@
 
 [![mcptry](https://mcptry.com/badge/xyz.wingoaaal/football)](https://mcptry.com/servers/xyz.wingoaaal/football)
 [![wingoaaal Football MCP on mcprush](https://mcprush.com/badge/wingoaaal-football-mcp/score.svg)](https://mcprush.com/to/wingoaaal-football-mcp?ref=badge)
+[![SealKeeper SEAL](https://api.sealkeeper.run/v1/agents/ZOn3Om2DSPfoYm30-YDdiY9ODySSwUT7s-gmdvlzbB8/badge.svg)](https://sealkeeper.run/agents/wingoaaal.xyz/wingoaaal-xyz)
 
 A **remote** [Model Context Protocol](https://modelcontextprotocol.io) server exposing free football tools
 and read-only football data from [wingoaaal.xyz](https://wingoaaal.xyz).
@@ -190,6 +191,7 @@ Source: URL      → canonical page, with UTM attribution
 - [Serverdex](https://serverdex.io/server/xyz-wingoaaal-football)
 - [mcptry](https://mcptry.com/servers/xyz.wingoaaal/football)
 - [mcprush](https://mcprush.com/wingoaaal/wingoaaal-football-mcp) — tool-list grade 96/100 · 7 tools
+- [SealKeeper](https://sealkeeper.run/agents/wingoaaal.xyz/wingoaaal-xyz) — Bronze SEAL · owner verified
 
 ## Licence
 
