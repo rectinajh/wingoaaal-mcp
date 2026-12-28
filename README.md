@@ -1,7 +1,7 @@
 # wingoaaal Football MCP (remote)
 
 [![mcptry](https://mcptry.com/badge/xyz.wingoaaal/football)](https://mcptry.com/servers/xyz.wingoaaal/football)
-[![wingoaaal Football MCP on mcprush](https://mcprush.com/badge/wingoaaal-football-mcp/score.svg)](https://mcprush.com/to/wingoaaal-football-mcp?ref=badge)
+[![wingoaaal Football MCP server](https://mcprush.com/badge/wingoaaal-football-mcp/card.svg)](https://mcprush.com/to/wingoaaal-football-mcp?ref=badge)
 [![SealKeeper SEAL](https://api.sealkeeper.run/v1/agents/ZOn3Om2DSPfoYm30-YDdiY9ODySSwUT7s-gmdvlzbB8/badge.svg)](https://sealkeeper.run/agents/wingoaaal.xyz/wingoaaal-xyz)
 
 A **remote** [Model Context Protocol](https://modelcontextprotocol.io) server exposing free football tools
